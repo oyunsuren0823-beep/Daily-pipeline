@@ -20,3 +20,4 @@
 2026-05-27 20:24:28,165 INFO aggregate: gold rows: 19 \u2192 gold/daily_revenue/revenue.parquet
 2026-05-27 20:24:28,167 INFO === pipeline OK: gold=gold/daily_revenue/revenue.parquet ===
 2026-05-27 20:41:08,675 INFO === schedule trigger ===
+2026-05-27 21:35:06,934 INFO === schedule trigger ===
