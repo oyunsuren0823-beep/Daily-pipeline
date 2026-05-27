@@ -1,0 +1,22 @@
+2026-05-27 19:38:31,974 INFO demo: pipeline log initialised
+2026-05-27 19:38:31,975 WARNING demo: this is a warning
+2026-05-27 19:38:31,975 ERROR demo: this would be an error
+2026-05-27 19:45:32,234 INFO demo: pipeline log initialised
+2026-05-27 19:45:32,235 WARNING demo: this is a warning
+2026-05-27 19:45:32,235 ERROR demo: this would be an error
+2026-05-27 19:45:56,891 INFO bronze: 100000 rows → bronze/orders/ingest_date=2026-05-27/orders.csv
+2026-05-27 20:04:16,927 INFO demo: pipeline log initialised
+2026-05-27 20:04:16,928 WARNING demo: this is a warning
+2026-05-27 20:04:16,929 ERROR demo: this would be an error
+2026-05-27 20:04:18,595 INFO bronze: 100000 rows → bronze/orders/ingest_date=2026-05-27/orders.csv
+2026-05-27 20:08:02,041 INFO === pipeline start ===
+2026-05-27 20:08:05,964 INFO bronze: 100000 rows \u2192 bronze/orders/ingest_date=2026-05-27/orders.csv
+2026-05-27 20:08:17,673 INFO transform: 100000 \u2192 75911 rows; 19 silver partitions written
+2026-05-27 20:08:21,761 INFO aggregate: gold rows: 19 \u2192 gold/daily_revenue/revenue.parquet
+2026-05-27 20:08:21,762 INFO === pipeline OK: gold=gold/daily_revenue/revenue.parquet ===
+2026-05-27 20:24:07,872 INFO === pipeline start ===
+2026-05-27 20:24:12,129 INFO bronze: 100000 rows \u2192 bronze/orders/ingest_date=2026-05-27/orders.csv
+2026-05-27 20:24:23,302 INFO transform: 100000 \u2192 75911 rows; 19 silver partitions written
+2026-05-27 20:24:28,165 INFO aggregate: gold rows: 19 \u2192 gold/daily_revenue/revenue.parquet
+2026-05-27 20:24:28,167 INFO === pipeline OK: gold=gold/daily_revenue/revenue.parquet ===
+2026-05-27 20:41:08,675 INFO === schedule trigger ===
